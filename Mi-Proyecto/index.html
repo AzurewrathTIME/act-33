@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRUD Alumnos</title>
+  <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+  <header class="header">
+    <img src="mi.png" alt="Logo" class="logo">
+    <h1>Administración de Alumnos</h1>
+  </header>
+
+  <main class="contenedor">
+    <section class="panel-formulario">
+      <h2 id="titulo-formulario">Registrar alumno</h2>
+
+      <form id="form-alumno" class="formulario">
+        <div class="campo">
+          <label for="matricula">Matrícula</label>
+          <input type="text" id="matricula" name="matricula" placeholder="A001" required>
+        </div>
+
+        <div class="campo">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ana" required>
+        </div>
+
+        <div class="campo">
+          <label for="edad">Edad</label>
+          <input type="number" id="edad" name="edad" placeholder="20" min="1" required>
+        </div>
+
+        <div class="acciones-formulario">
+          <button type="submit" id="btn-submit">Registrar</button>
+          <button type="button" id="btn-cancelar-edicion" style="display:none;">Cancelar</button>
+        </div>
+      </form>
+
+      <p id="api-resultado" class="api-resultado"></p>
+    </section>
+
+    <section class="panel-tabla">
+      <div class="barra-tabla">
+        <h2>Lista de alumnos</h2>
+        <button type="button" id="btn-actualizar">Actualizar</button>
+      </div>
+
+      <p id="tabla-estado" class="tabla-estado"></p>
+
+      <table class="tabla-alumnos">
+        <thead>
+          <tr>
+            <th>Matrícula</th>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-tabla"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
